@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+ss-sql-env/
+data/*.csv
+.DS_Store
